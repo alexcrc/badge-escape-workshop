@@ -14,4 +14,4 @@ The workshop parent GitOps repository sources the self-contained `k8s/` director
 4. Add [badge-escape.yaml](badge-escape.yaml) to the workshop parent repository at `bootstrap/apps/badge-escape.yaml` through the organizer's GitOps workflow.
 5. Once the Deployment is ready, verify the route to `badge-escape.lab.pocs.plural.sh`, request `/healthz`, and start a keyboard round in a fresh browser.
 
-The Ingress uses the workshop's reported `nginx`-compatible class and sends requests to Service port 80. Check the lab's routing and TLS setup before sharing the URL.
+The Ingress uses class `traefik` and sends requests to Service port 80. Check the lab's routing and TLS setup before sharing the URL.
