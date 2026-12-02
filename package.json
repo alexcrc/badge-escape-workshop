@@ -1,0 +1,15 @@
+{
+  "name": "badge-escape-workshop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A portable browser-game starter and agent instructions for a two-hour workshop.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node --check game.js && node --check serve.mjs",
+    "dev": "node serve.mjs",
+    "test": "node tests/gameplay.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

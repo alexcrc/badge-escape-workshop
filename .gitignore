@@ -1,0 +1,14 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kubeconfig
+kubeconfig*
+.aws/
+.DS_Store
+*.log
+dist/
+artifacts/
+.openai/

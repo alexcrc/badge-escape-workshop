@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: badge-escape
+  labels:
+    app.kubernetes.io/name: badge-escape
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: badge-escape
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
