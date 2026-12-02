@@ -1,0 +1,29 @@
+apiVersion: deployments.plural.sh/v1alpha1
+kind: GitRepository
+metadata:
+  name: badge-escape
+  namespace: infra
+spec:
+  url: https://github.com/alexcrc/badge-escape-workshop.git
+---
+apiVersion: deployments.plural.sh/v1alpha1
+kind: ServiceDeployment
+metadata:
+  name: badge-escape
+  namespace: infra
+spec:
+  name: badge-escape
+  namespace: badge-escape
+  repositoryRef:
+    kind: GitRepository
+    name: badge-escape
+    namespace: infra
+  git:
+    folder: k8s
+    ref: main
+  kustomize:
+    path: .
+  clusterRef:
+    kind: Cluster
+    name: ekslab-prod
+    namespace: infra

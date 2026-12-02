@@ -2,6 +2,8 @@
 
 **Use the organizer's build, registry, GitOps and routing instructions first.** These files are portable examples for a static browser game, not a provisioned or tested EKS deployment.
 
+For the Plural workshop's `ekslab-prod` cluster, see the [Kustomize and parent registration instructions](plural/README.md).
+
 ## What is supplied
 
 - `../Dockerfile`: serves only the four game assets, using an unprivileged NGINX image.
