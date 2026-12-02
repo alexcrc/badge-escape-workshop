@@ -5,5 +5,6 @@ resources:
   - service.yaml
   - ingress.yaml
 images:
-  # Set newName and a tag or digest to the workshop-published image.
   - name: badge-escape
+    newName: ghcr.io/alexcrc/badge-escape-workshop
+    digest: sha256:ecac28b24c954c06a5aefb60040b41fdab711b02de8139ba4286a8c25553db58
